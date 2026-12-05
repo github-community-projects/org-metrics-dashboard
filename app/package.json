@@ -38,18 +38,18 @@
     "@types/node": "20.11.30",
     "@types/react": "18.2.67",
     "@types/react-dom": "18.2.22",
-    "@typescript-eslint/eslint-plugin": "^7.3.1",
-    "@typescript-eslint/parser": "^7.3.1",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
     "eslint": "^8.57.0",
     "eslint-config-next": "^13",
     "eslint-import-resolver-typescript": "^3.7.0",
     "eslint-plugin-compat": "^4.2.0",
     "eslint-plugin-delegated-events": "^1.0.0",
-    "eslint-plugin-github": "^4.10.2",
+    "eslint-plugin-github": "^6.1.2",
     "eslint-plugin-import": "^2.31.0",
     "eslint-plugin-primer-react": "^4.1.2",
     "eslint-plugin-react": "^7.37.2",
-    "glob": "^10.3.10",
+    "glob": "^15.0.0",
     "prettier": "^3.4.2"
   }
 }
