@@ -46,7 +46,7 @@
     "typescript": "^5.7.2",
     "unbuild": "^2.0.0",
     "vite": "^5.4.14",
-    "vitest": "^1.6.1"
+    "vitest": "^5.1.2"
   },
   "dependencies": {
     "@octokit/graphql-schema": "^14.50.0",
